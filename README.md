@@ -137,6 +137,18 @@ The function is robust and handles various edge cases:
 - Multiple possible solutions
 - No possible solutions
 
+## Run the program by :
+```
+npx serve 
+```
+or use Live server 
+
+## created by :
+-younesse amazzal
+-Ayyoub outrgua
+-MOHAMMED EL GHAMARI
+
+
 ### if you would see solve how it work
 ---copy the code in the bolow instead of origin solve function 
 ```
